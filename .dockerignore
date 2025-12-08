@@ -1,0 +1,10 @@
+target/
+.git/
+.gitignore
+*.md
+postgres-data/
+.DS_Store
+*.log
+.idea/
+*.iml
+.vscode/
