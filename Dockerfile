@@ -13,7 +13,8 @@ COPY src ./src
 RUN mvn clean package -DskipTests
 
 # Stage 2: Run the application
-FROM eclipse-temurin:17-jre
+# Using JDK instead of JRE to include diagnostic tools (jstat, jcmd, jmap, etc.)
+FROM eclipse-temurin:17-jdk
 WORKDIR /app
 
 # Copy the built JAR from build stage
